@@ -1,0 +1,2 @@
+exports.getByChild = async (req, res, next) => { res.status(501).json({ message: 'Not implemented' }); };
+exports.create = async (req, res, next) => { res.status(501).json({ message: 'Not implemented' }); }; 
